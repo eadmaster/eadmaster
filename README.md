@@ -59,6 +59,8 @@
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@eadmaster2)
 [![Stack Exchange](https://img.shields.io/badge/StackExchange-%23ffffff.svg?style=for-the-badge&logo=StackExchange)](https://stackexchange.com/users/416057/eadmaster)
 
+[![DMs](https://img.shields.io/badge/message-blue)](https://eadmaster.altervista.org/pub/index.php?page=contact)
+
 <!--
 
 # Desktop Apps
