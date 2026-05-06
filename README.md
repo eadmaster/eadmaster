@@ -2,8 +2,8 @@
 
 # Currently working on
 
- - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
  - [ezrominject](https://github.com/eadmaster/ezrominject)
+ - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
 
 
 # Previously worked on
@@ -16,6 +16,7 @@
  - Fan translations:
    - [Princess Crown (Saturn)](https://github.com/eadmaster/pcrown)
    - [Slime Mori Mori (GBA)](https://github.com/eadmaster/Translimeation)
+   - [Fray CD - Xak Gaiden (PCECD)](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD)
  - Embedded Software:
    - [Bruce ESP32 firmware improvements and new features](https://github.com/pr3y/Bruce/pulls?q=author%3Aeadmaster+)
  - libretro cores [per-channel volume hacks](https://eadmaster.altervista.org/wordpress/archives/90):
