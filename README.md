@@ -3,6 +3,7 @@
 # Currently working on
 
  - [ezrominject](https://github.com/eadmaster/ezrominject)
+ - [mGBA per-sprite custom palettes](https://github.com/mgba-emu/mgba/issues/3780)
  - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
 
 
