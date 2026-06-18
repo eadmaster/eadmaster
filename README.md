@@ -3,13 +3,12 @@
 # Currently working on
 
  - [Lion Trophy Show Recreation](https://github.com/eadmaster/Lion-Trophy-Show-Recreation) ([play online](https://eadmaster.github.io/Lion-Trophy-Show-Recreation/))
- - [ezrominject](https://github.com/eadmaster/ezrominject)
- - [mGBA Colorizer (Per-tile Custom Palettes)](https://github.com/eadmaster/mgba-colorizer)
+ - [mGBA Colorizer](https://github.com/eadmaster/mgba-colorizer)
  - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
-
 
 # Previously worked on
 
+ - [ezrominject](https://github.com/eadmaster/ezrominject)
  - Retroarch new features and scripts: [multi-softpatching support](https://github.com/libretro/RetroArch/pull/12281), [UDP commands for scripting](https://github.com/libretro/RetroArch/pull/10095), [Lua scripting support](https://github.com/libretro/RetroArch/pull/18789)
      - [Native cheats converter](https://github.com/libretro/libretro-database/issues/1360)
      - [RetroHiscores](https://github.com/eadmaster/RetroHiscores)
