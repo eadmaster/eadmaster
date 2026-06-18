@@ -2,8 +2,9 @@
 
 # Currently working on
 
+ - [Lion Trophy Show Recreation](https://github.com/eadmaster/Lion-Trophy-Show-Recreation) ([play online](https://eadmaster.github.io/Lion-Trophy-Show-Recreation/))
  - [ezrominject](https://github.com/eadmaster/ezrominject)
- - [mGBA Per-tile Custom Palettes](https://github.com/mgba-emu/mgba/issues/3780)
+ - [mGBA Colorizer (Per-tile Custom Palettes)](https://github.com/eadmaster/mgba-colorizer)
  - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
 
 
