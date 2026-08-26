@@ -2,12 +2,12 @@
 
 # Currently working on
 
- - [Lion Trophy Show Recreation](https://github.com/eadmaster/Lion-Trophy-Show-Recreation) ([play online](https://eadmaster.github.io/Lion-Trophy-Show-Recreation/))
  - [mGBA Per-tile Custom Palettes](https://github.com/eadmaster/mgba-colorizer)
  - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
 
 # Previously worked on
 
+ - [Lion Trophy Show Recreation](https://github.com/eadmaster/Lion-Trophy-Show-Recreation) ([play online](https://eadmaster.github.io/Lion-Trophy-Show-Recreation/))
  - [ezrominject](https://github.com/eadmaster/ezrominject)
  - Retroarch new features and scripts: [multi-softpatching support](https://github.com/libretro/RetroArch/pull/12281), [UDP commands for scripting](https://github.com/libretro/RetroArch/pull/10095), [Lua scripting support](https://github.com/libretro/RetroArch/pull/18789)
      - [Native cheats converter](https://github.com/libretro/libretro-database/issues/1360)
@@ -18,6 +18,7 @@
    - [Princess Crown (Saturn)](https://github.com/eadmaster/pcrown)
    - [Slime Mori Mori (GBA)](https://github.com/eadmaster/Translimeation)
    - [Fray CD - Xak Gaiden (PCECD)](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD) ([demo](https://www.youtube.com/watch?v=i9narqqNFp0))
+   - [Valkyrie No Bouken remake (PS1)](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)
  - Embedded Software:
    - [Bruce ESP32 firmware improvements and new features](https://github.com/pr3y/Bruce/pulls?q=author%3Aeadmaster+)
  - libretro cores [per-channel volume hacks](https://eadmaster.altervista.org/wordpress/archives/90):
