@@ -3,7 +3,6 @@
 # Currently working on
 
  - [mGBA Per-tile Custom Palettes](https://github.com/eadmaster/mgba-colorizer)
- - [Robbit Mon Dieu PS1 fan translation](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
 
 # Previously worked on
 
@@ -19,6 +18,7 @@
    - [Slime Mori Mori (GBA)](https://github.com/eadmaster/Translimeation)
    - [Fray CD - Xak Gaiden (PCECD)](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD) ([demo](https://www.youtube.com/watch?v=i9narqqNFp0))
    - [Valkyrie No Bouken remake (PS1)](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)
+   - [Robbit Mon Dieu (PS1)](https://github.com/eadmaster/RobbitMonDieuPS1EngHack)
  - Embedded Software:
    - [Bruce ESP32 firmware improvements and new features](https://github.com/pr3y/Bruce/pulls?q=author%3Aeadmaster+)
  - libretro cores [per-channel volume hacks](https://eadmaster.altervista.org/wordpress/archives/90):
